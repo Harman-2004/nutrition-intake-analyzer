@@ -1,0 +1,29 @@
+# Python virtual environments
+backend/.venv/
+.venv/
+venv/
+ENV/
+env/
+backend/__pycache__/
+app/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+backend/.pytest_cache/
+.pytest_cache/
+
+# Environments / Secrets
+.env
+.env.local
+.env.*.local
+
+# Node / JS
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
